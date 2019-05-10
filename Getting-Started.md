@@ -1,7 +1,8 @@
 Add the following to pubspec.yaml
-`dependencies:
+```
+dependencies:
   baseplate: ^0.1.1
-`
+```
 
 Run `flutter packages get` in the command line.
 
