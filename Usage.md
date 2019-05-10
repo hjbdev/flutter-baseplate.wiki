@@ -18,3 +18,13 @@ The default width is 12, full width. As per Bootstrap.
 | children   | List<bpCol> | The columns inside the row                                                                 |
 
 ## bpCol
+| Parameter | Type | Description                                    |
+|-----------|------|------------------------------------------------|
+| w360      | int  | Column size (1-12) for screen widths <= 360px  |
+| w540      | int  | Column size (1-12) for screen widths <= 540px  |
+| w720      | int  | Column size (1-12) for screen widths <= 720px  |
+| w1024     | int  | Column size (1-12) for screen widths <= 1024px |
+| w1200     | int  | Column size (1-12) for screen widths <= 1200px |
+| w1500     | int  | Column size (1-12) for screen widths <= 1500px |
+| w2000     | int  | Column size (1-12) for screen widths <= 2000px |
+| w2500     | int  | Column size (1-12) for screen widths <= 2500px |
