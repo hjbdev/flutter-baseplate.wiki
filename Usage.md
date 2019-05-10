@@ -9,10 +9,12 @@ Instead of using sizes like `md`, `sm`, `lg` etc, I opted to use screen sizes. S
 The default width is 12, full width. As per Bootstrap.
 
 # API:
-## Row
+## bpRow
 | Parameter  | Type        | Description                                                                                |
 |------------|-------------|--------------------------------------------------------------------------------------------|
 | gutter     | double      | The gap (in pixels) between the columns.                                                   |
 | padding    | double      | The padding (in pixels) on the outside of the row.                                         |
 | runSpacing | double      | The gap (in pixels) between each layer of the row if the columns wrap onto multiple lines. |
 | children   | List<bpCol> | The columns inside the row                                                                 |
+
+## bpCol
