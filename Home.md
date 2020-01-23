@@ -1,5 +1,7 @@
 Welcome to the flutter-baseplate wiki!
 
+For all the good stuff, click Usage on the right.
+
 **Important Note**
 There are two ways of using the widgets supplied in this package, you can use `Baseplate.row()` and `Baseplate.col` _or_ you can use `bpRow()` and `bpCol()`
 
